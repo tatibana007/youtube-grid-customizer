@@ -1,0 +1,7 @@
+# 生成ツール
+icons/generate-icons.html
+icons/icon.svg
+
+# OS
+.DS_Store
+Thumbs.db

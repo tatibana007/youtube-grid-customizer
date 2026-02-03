@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Grid Customizer",
+  "version": "1.0.0",
+  "description": "YouTubeのグリッド表示の列数をカスタマイズできます",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube Grid Customizer",
+    "default_icon": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
